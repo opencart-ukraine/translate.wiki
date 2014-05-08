@@ -1,0 +1,4 @@
+**Безкоштовні програми**
+
+1. [Opencart Translator](http://www.opencart.com/index.php?route=extension/extension/info&extension_id=4183&filter_search=translator) - доволі функціональний модуль, який дозволяє в рамках адміністративної панелі шукати та редагувати потрібний текст. Є функції перевірки перекладу, генерації мовних файлів та експорту у форматі excel.
+2. [Magic Translations](http://www.opencart.com/index.php?route=extension/extension/info&extension_id=13548&filter_search=translator) - на відміну від попереднього варіанту, не потребує створення окремих таблиць в базі даних, інтерфейс перекладу реалізовано на JS, є підтримка гарячих клавіш. Також доступні елементи пошуку та перевірки мовних пакетів.
